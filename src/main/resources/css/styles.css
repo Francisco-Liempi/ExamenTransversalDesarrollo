@@ -1,0 +1,175 @@
+/* ============================================================================
+ * Hoja de estilos principal - ArteMuro
+ * ============================================================================ */
+
+.root {
+    -fx-font-family: "Segoe UI", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #f4f6f9;
+    -fx-text-fill: #1e293b;
+}
+
+.header-bar {
+    -fx-background-color: #1e293b;
+    -fx-padding: 16 24 16 24;
+}
+
+.app-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.app-subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #cbd5e1;
+}
+
+.content-container {
+    -fx-padding: 18 24 18 24;
+    -fx-spacing: 14;
+}
+
+.card-panel {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 14 16 14 16;
+}
+
+.summary-bar {
+    -fx-background-color: #eef2ff;
+    -fx-background-radius: 8;
+    -fx-border-color: #c7d2fe;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-padding: 12 18 12 18;
+}
+
+.metric-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #475569;
+    -fx-font-weight: bold;
+}
+
+.metric-value {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e3a8a;
+}
+
+.section-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+.resumen-text {
+    -fx-font-size: 12.5px;
+    -fx-text-fill: #334155;
+}
+
+.text-field, .combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 6 10 6 10;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #2563eb;
+    -fx-border-width: 1.5;
+}
+
+.text-field:disabled, .combo-box:disabled {
+    -fx-opacity: 0.55;
+    -fx-background-color: #f1f5f9;
+}
+
+.button {
+    -fx-background-radius: 6;
+    -fx-padding: 8 16 8 16;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.btn-primary {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: #ffffff;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.btn-secondary {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #1e293b;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #cbd5e1;
+}
+
+.btn-danger {
+    -fx-background-color: #dc2626;
+    -fx-text-fill: #ffffff;
+}
+
+.btn-danger:hover {
+    -fx-background-color: #b91c1c;
+}
+
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #f1f5f9;
+}
+
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #334155;
+    -fx-padding: 8 6 8 6;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #dbeafe;
+    -fx-text-fill: #0f172a;
+}
+
+.form-container {
+    -fx-padding: 20 24 20 24;
+    -fx-spacing: 14;
+    -fx-background-color: #f8fafc;
+}
+
+.subtype-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 12;
+}
+
+.subtype-box:disabled {
+    -fx-opacity: 0.5;
+    -fx-background-color: #f1f5f9;
+}
+
+.field-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #334155;
+}
+
+.hint-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #64748b;
+}
